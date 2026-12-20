@@ -1,0 +1,18 @@
+# Dataset (download from Kaggle, see README)
+data/
+
+# SQLite database created by the notebook (about 70 MB)
+fraud.db
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
